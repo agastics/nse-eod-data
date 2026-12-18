@@ -1,9 +1,15 @@
 {
- "last_trading_date": "2026-12-17",
+ "last_trading_date": "2026-12-18",
  "note": "seeded",
- "checked_at": "2026-12-18T01:14+05:30",
- "days_added": [],
- "adjustments": [],
- "log": [],
+ "checked_at": "2026-12-18T23:48+05:30",
+ "days_added": [
+  "2026-12-18"
+ ],
+ "adjustments": [
+  "CHOICEIN x0.5000 before 2026-12-18 (raw jump -49.5%)"
+ ],
+ "log": [
+  "2026-12-18: 498 stocks (udiff), indices ['NIFTY50', 'NIFTY500', 'NIFTYMIDCAP150', 'NIFTYSMALLCAP250']"
+ ],
  "symbols": 556
 }
