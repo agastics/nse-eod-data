@@ -1,9 +1,13 @@
 {
- "last_trading_date": "2026-12-21",
+ "last_trading_date": "2026-12-22",
  "note": "seeded",
- "checked_at": "2026-12-22T04:08+05:30",
- "days_added": [],
+ "checked_at": "2026-12-23T01:29+05:30",
+ "days_added": [
+  "2026-12-22"
+ ],
  "adjustments": [],
- "log": [],
+ "log": [
+  "2026-12-22: 498 stocks (udiff), indices ['NIFTY50', 'NIFTY500', 'NIFTYMIDCAP150', 'NIFTYSMALLCAP250']"
+ ],
  "symbols": 556
 }
